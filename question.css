@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    height: 100vh;          /* no min-height */
+    overflow: hidden;       /* clave: mata el scroll */
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-image: url("Rosas-rojas-en-su-esplendor.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;     /* referencia absoluta */
+}
+
+main{
+    text-align: center;
+}
+
+h1{
+    color: gainsboro;
+}
+
+/* buttons */
+.btn-group {
+    display: flex;
+    gap: 5rem;
+    margin-top: 1.5rem;
+}
+.btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.7rem 1.8rem;
+
+    background-color: #f4d7a1;
+    color: #7a0f1b;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 999px;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px gainsboro;
+}
+.btn:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 8px whitesmoke;
+}
+/* .btn-no-wrapper {
+    width: 120px;
+    height: 60px;
+    position: relative;
+    overflow: hidden;
+} */
+.btn-no {
+    position: absolute;
+}
+
+.alert {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.alert-content {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 2rem 2.5rem;
+    border: 1px solid #ff5f7e;
+    border-radius: 20px;
+
+    text-align: center;
+    color: gainsboro;
+
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.alert-title {
+    font-size: 1.8rem;
+    color: gainsboro;
+}
+
+.alert-content p {
+    font-size: 1.3rem;
+    color: gainsboro;
+}
+
+.hidden {
+    display: none;
+}
+
+.video-btn {
+    margin-top: 1.5rem;
+    padding: 0.6rem 1.6rem;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+
+    background-color: #f4d7a1;
+    color: #7a0f1b;
+    font-weight: bold;
+}
+.video-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(255, 95, 126, 0.4);
+}
+
+.video-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 8px rgba(255, 95, 126, 0.3);
+}
+
+.video-container {
+    margin-top: 1.5rem;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 200px;
+    border-radius: 12px;
+}
+
+.video-container.hidden {
+    display: none;
+}
